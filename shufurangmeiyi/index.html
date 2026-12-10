@@ -1,0 +1,845 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>孰妇_孰妇品牌官网_孰妇生活方式与东方家庭美学</title>
+<meta name="description" content="孰妇品牌官方网站，专注东方家庭生活方式的器物与美学研究，提供孰妇甄选器物、家庭叙事专栏与线下体验空间，让日常烟火拥有从容的质感。">
+<meta name="keywords" content="孰妇,孰妇品牌,孰妇生活方式,孰妇器物,东方家庭美学">
+<meta name="theme-color" content="#2f5d50">
+<link rel="canonical" href="https://www.shufu-brand.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "孰妇",
+  "alternateName": "孰妇生活",
+  "url": "https://www.shufu-brand.example/",
+  "description": "孰妇是专注东方家庭生活方式的品牌，以甄选器物与家庭叙事专栏为核心，主张在日常烟火中从容有序。",
+  "slogan": "日常有序，烟火有度",
+  "foundingDate": "2018-05-20",
+  "areaServed": "中国",
+  "sameAs": [
+    "https://weibo.com/shufu-brand",
+    "https://www.xiaohongshu.com/shufu-brand"
+  ]
+}
+</script>
+<style>
+  :root{
+    --brand:#2f5d50;
+    --brand-deep:#1e3f36;
+    --brand-light:#7fae9d;
+    --accent:#c8734a;
+    --accent-soft:#f2e2d7;
+    --ink:#22312c;
+    --ink-soft:#5b6b64;
+    --line:#dfe6e2;
+    --paper:#f6f8f6;
+    --white:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(34,49,44,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  ul{list-style:none;margin:0;padding:0}
+  h1,h2,h3,h4{margin:0 0 .6em;line-height:1.3;font-weight:700}
+  h1{font-size:clamp(1.75rem,4vw,2.8rem)}
+  h2{font-size:clamp(1.4rem,2.8vw,2rem)}
+  h3{font-size:clamp(1.05rem,1.8vw,1.3rem)}
+  p{margin:0 0 1em}
+  .wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 5vw}
+  .section{padding:64px 0}
+  .section-head{max-width:720px;margin-bottom:36px}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:.22em;
+    color:var(--accent);text-transform:uppercase;margin-bottom:.6em;
+    border-left:3px solid var(--accent);padding-left:.6em;
+  }
+  .lead{color:var(--ink-soft);font-size:1.02rem}
+  .btn{
+    display:inline-block;padding:.72em 1.5em;border-radius:999px;
+    background:var(--brand);color:#fff;font-weight:600;font-size:.95rem;
+    border:1px solid var(--brand);cursor:pointer;transition:.25s ease;
+  }
+  .btn:hover,.btn:focus-visible{background:var(--brand-deep);border-color:var(--brand-deep);outline:none;transform:translateY(-2px)}
+  .btn-ghost{background:transparent;color:var(--brand)}
+  .btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand);color:#fff}
+
+  /* header */
+  header.site-head{
+    position:sticky;top:0;z-index:50;
+    background:rgba(246,248,246,.92);backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .head-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.35rem;letter-spacing:.18em;color:var(--brand-deep)}
+  .logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+  nav.main-nav{display:flex;gap:6px;align-items:center}
+  nav.main-nav a{
+    padding:.45em .8em;border-radius:8px;font-size:.92rem;color:var(--ink-soft);
+    transition:.2s;
+  }
+  nav.main-nav a:hover,nav.main-nav a:focus-visible{color:var(--brand);background:#e8efeb;outline:none}
+  .nav-toggle{
+    display:none;background:var(--white);border:1px solid var(--line);border-radius:10px;
+    width:44px;height:44px;font-size:1.25rem;color:var(--brand);cursor:pointer;
+  }
+  .nav-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+  /* hero */
+  .hero{
+    background:
+      radial-gradient(circle at 85% 15%,rgba(200,115,74,.16),transparent 45%),
+      linear-gradient(160deg,#eef4f1 0%,#f6f8f6 60%,#f2e9e1 100%);
+    padding:70px 0 60px;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+  .hero h1 span{color:var(--brand);border-bottom:4px solid var(--accent-soft)}
+  .hero .lead{max-width:34em}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:22px}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:38px;border-top:1px solid var(--line);padding-top:22px}
+  .hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-deep)}
+  .hero-stats div span{font-size:.86rem;color:var(--ink-soft)}
+  .hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+  .hero-figure figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding:36px 20px 16px;
+    background:linear-gradient(transparent,rgba(30,63,54,.78));
+    color:#fff;font-size:.84rem;
+  }
+
+  /* pillar */
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .pillar{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px 22px;transition:.25s ease;
+  }
+  .pillar:hover,.pillar:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+  .pillar .num{font-size:.8rem;letter-spacing:.2em;color:var(--accent);font-weight:700}
+  .pillar h3{margin-top:.3em}
+  .pillar p{color:var(--ink-soft);font-size:.94rem;margin-bottom:0}
+
+  /* collection filter */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:28px}
+  .chip{
+    border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+    padding:.42em 1em;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand-light);color:var(--brand)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .search-box{flex:1 1 220px;min-width:180px;position:relative}
+  .search-box input{
+    width:100%;padding:.55em 1em .55em 2.4em;border-radius:999px;
+    border:1px solid var(--line);background:var(--white);font-size:.9rem;color:var(--ink);
+  }
+  .search-box input:focus{outline:2px solid var(--brand-light);outline-offset:1px}
+  .search-box::before{content:"⌕";position:absolute;left:.95em;top:50%;transform:translateY(-50%);color:var(--ink-soft);font-size:1.1rem}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .card{
+    background:var(--white);border-radius:var(--radius);overflow:hidden;
+    border:1px solid var(--line);display:flex;flex-direction:column;
+    transition:.28s ease;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+  .card figure{margin:0;overflow:hidden;aspect-ratio:4/3;background:#e9efec}
+  .card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .card:hover figure img{transform:scale(1.04)}
+  .card-body{padding:18px 20px 22px;display:flex;flex-direction:column;flex:1}
+  .tag{font-size:.74rem;letter-spacing:.1em;color:var(--accent);font-weight:700;margin-bottom:.4em}
+  .card-body h3{font-size:1.08rem;margin-bottom:.4em}
+  .card-body p{font-size:.92rem;color:var(--ink-soft);flex:1}
+  .card-foot{display:flex;align-items:center;justify-content:space-between;margin-top:8px;gap:10px}
+  .price{font-weight:700;color:var(--brand-deep)}
+  .like-btn{
+    border:1px solid var(--line);background:var(--white);border-radius:999px;
+    padding:.32em .8em;font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+    display:inline-flex;align-items:center;gap:6px;
+  }
+  .like-btn:hover{border-color:var(--accent);color:var(--accent)}
+  .like-btn[data-liked="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+  .empty-tip{display:none;text-align:center;color:var(--ink-soft);padding:40px 0}
+  .empty-tip.show{display:block}
+
+  /* story */
+  .story{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .story-grid figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  blockquote{
+    margin:0 0 20px;padding:16px 22px;border-left:4px solid var(--brand-light);
+    background:#eef4f1;border-radius:0 12px 12px 0;color:var(--brand-deep);font-size:1.02rem;
+  }
+  .facts{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:24px}
+  .facts div{background:var(--paper);border-radius:12px;padding:14px 16px;border:1px solid var(--line)}
+  .facts strong{display:block;color:var(--brand-deep)}
+  .facts span{font-size:.87rem;color:var(--ink-soft)}
+
+  /* timeline */
+  .timeline{position:relative;margin-top:10px;padding-left:26px;border-left:2px solid var(--line)}
+  .timeline-item{position:relative;padding:0 0 30px 8px}
+  .timeline-item::before{
+    content:"";position:absolute;left:-34px;top:6px;width:12px;height:12px;
+    border-radius:50%;background:var(--white);border:3px solid var(--brand-light);
+  }
+  .timeline-item:last-child{padding-bottom:0}
+  .timeline-item .year{font-weight:800;color:var(--accent);font-size:.9rem;letter-spacing:.1em}
+  .timeline-item p{color:var(--ink-soft);font-size:.95rem;margin:.2em 0 0}
+
+  /* faq */
+  .faq-list{max-width:820px}
+  .faq-item{
+    border:1px solid var(--line);border-radius:12px;background:var(--white);
+    margin-bottom:12px;overflow:hidden;
+  }
+  .faq-item h3{margin:0}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;cursor:pointer;
+    padding:16px 48px 16px 20px;font-size:1rem;font-weight:600;color:var(--ink);
+    position:relative;font-family:inherit;
+  }
+  .faq-q:focus-visible{outline:2px solid var(--brand-light);outline-offset:-2px}
+  .faq-q::after{
+    content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);
+    font-size:1.3rem;color:var(--accent);transition:transform .25s;
+  }
+  .faq-item.open .faq-q::after{transform:translateY(-50%) rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.94rem}
+  .faq-a p{padding:0 20px 18px;margin:0}
+
+  /* cta / contact */
+  .cta{
+    background:linear-gradient(140deg,var(--brand-deep),var(--brand) 70%);
+    color:#fff;border-radius:22px;padding:48px clamp(22px,5vw,56px);
+    display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center;
+  }
+  .cta h2{color:#fff}
+  .cta p{color:#dbe8e3;margin-bottom:0}
+  .cta-actions{display:flex;flex-direction:column;gap:12px}
+  .cta .btn{background:#fff;color:var(--brand-deep);border-color:#fff;text-align:center}
+  .cta .btn:hover,.cta .btn:focus-visible{background:var(--accent-soft);border-color:var(--accent-soft);color:var(--brand-deep)}
+  .cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+  .cta .btn-ghost:hover,.cta .btn-ghost:focus-visible{background:rgba(255,255,255,.14);color:#fff}
+
+  /* footer */
+  footer.site-foot{background:#1b302a;color:#c9d8d2;padding:56px 0 28px;margin-top:64px}
+  .foot-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:32px}
+  footer h4{color:#fff;font-size:.95rem;letter-spacing:.08em;margin-bottom:14px}
+  footer ul li{margin-bottom:8px}
+  footer a{font-size:.9rem;color:#b6c8c1;transition:.2s}
+  footer a:hover,footer a:focus-visible{color:#fff}
+  .foot-brand p{font-size:.9rem;color:#a9bdb5;max-width:26em}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:36px;padding-top:20px;
+    display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
+    font-size:.82rem;color:#93a8a0;
+  }
+  .copy-btn{background:none;border:1px solid rgba(255,255,255,.3);color:#c9d8d2;border-radius:999px;padding:.3em .9em;font-size:.8rem;cursor:pointer;transition:.2s;font-family:inherit}
+  .copy-btn:hover{border-color:#fff;color:#fff}
+
+  /* toast & top */
+  .toast{
+    position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+    background:var(--brand-deep);color:#fff;padding:.7em 1.4em;border-radius:999px;
+    font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:var(--shadow);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .to-top{
+    position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+    border:1px solid var(--line);background:var(--white);color:var(--brand);font-size:1.1rem;
+    cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{background:var(--brand);color:#fff}
+  .to-top:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+  /* modal */
+  .modal{
+    position:fixed;inset:0;background:rgba(27,48,42,.55);display:flex;
+    align-items:center;justify-content:center;padding:20px;z-index:100;
+    opacity:0;pointer-events:none;transition:.25s;
+  }
+  .modal.show{opacity:1;pointer-events:auto}
+  .modal-card{
+    background:var(--white);border-radius:18px;max-width:520px;width:100%;
+    padding:30px clamp(20px,4vw,36px);box-shadow:0 24px 60px rgba(0,0,0,.25);
+    transform:translateY(14px);transition:.25s;
+  }
+  .modal.show .modal-card{transform:none}
+  .modal-card h3{margin-bottom:.4em}
+  .modal-card p{color:var(--ink-soft);font-size:.94rem}
+  .modal-close{
+    float:right;border:0;background:var(--paper);border-radius:50%;width:34px;height:34px;
+    font-size:1.05rem;cursor:pointer;color:var(--ink-soft);
+  }
+  .modal-close:hover{background:var(--accent-soft);color:var(--accent)}
+  .modal-close:focus-visible{outline:2px solid var(--brand-light);outline-offset:2px}
+  .modal input,.modal textarea{
+    width:100%;border:1px solid var(--line);border-radius:10px;padding:.6em .8em;
+    font-family:inherit;font-size:.92rem;margin-bottom:12px;background:var(--paper);color:var(--ink);
+  }
+  .modal input:focus,.modal textarea:focus{outline:2px solid var(--brand-light);outline-offset:1px}
+
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:34px}
+    .cards{grid-template-columns:repeat(2,1fr)}
+    .pillars{grid-template-columns:1fr 1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .story-grid{grid-template-columns:1fr;gap:30px}
+    .cta{grid-template-columns:1fr}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-flex;align-items:center;justify-content:center}
+    nav.main-nav{
+      position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+      background:var(--white);border-bottom:1px solid var(--line);padding:10px 5vw 18px;
+      gap:2px;display:none;box-shadow:0 12px 24px rgba(34,49,44,.08);
+    }
+    nav.main-nav.open{display:flex}
+    nav.main-nav a{padding:.7em .6em;font-size:.98rem}
+    .section{padding:48px 0}
+    .cards{grid-template-columns:1fr}
+    .pillars{grid-template-columns:1fr}
+    .facts{grid-template-columns:1fr}
+    .hero{padding:48px 0 40px}
+    .hero-stats{gap:20px}
+    .foot-grid{grid-template-columns:1fr;gap:24px}
+    .cta{padding:34px 22px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top" aria-label="孰妇 品牌首页"><span class="dot" aria-hidden="true"></span>孰妇</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#pillars">品牌主张</a>
+      <a href="#collection">甄选器物</a>
+      <a href="#story">孰妇故事</a>
+      <a href="#journal">家庭叙事</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Shufu · 东方家庭生活方式</span>
+        <h1 id="heroTitle">孰妇：让每一日的<span>烟火</span>，都有从容的秩序</h1>
+        <p class="lead">孰妇是一个从厨房与客厅出发的东方家庭生活方式品牌。我们相信，家不是被整理出来的样板，而是被一顿顿饭、一次次擦拭与一句句家常慢慢养出来的。孰妇以甄选器物、家庭叙事与原产地合作，陪你把琐碎的日常过得有条理、有温度。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#collection">浏览孰妇甄选</a>
+          <a class="btn btn-ghost" href="#story">读懂孰妇</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>2018</strong><span>孰妇品牌创立</span></div>
+          <div><strong>46</strong><span>长期合作手作工坊</span></div>
+          <div><strong>12万+</strong><span>家庭使用孰妇器物</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=900&q=70" alt="孰妇品牌厨房生活场景，木质台面上摆放陶制餐具与新鲜食材" width="900" height="675" loading="eager">
+        <figcaption>孰妇认为，厨房是家里最诚实的房间——器物如何摆放，生活就如何展开。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- PILLARS -->
+  <section class="section" id="pillars" aria-labelledby="pillarsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Brand Proposition</span>
+        <h2 id="pillarsTitle">孰妇的三条主张</h2>
+        <p class="lead">“孰”是追问，也是体认；“妇”指向家庭生活中那份被长期承担、却常被忽略的细致劳动。孰妇把这份劳动当作值得被认真对待的技艺。</p>
+      </div>
+      <div class="pillars">
+        <article class="pillar">
+          <span class="num">01</span>
+          <h3>器物要经得起日子</h3>
+          <p>孰妇的选品从一只碗的握感开始。我们更在意釉面是否耐得住反复刷洗、木柄会不会在潮湿里发霉、锅沿能否稳稳搁住一把勺。好看是结果，好用才是前提。</p>
+        </article>
+        <article class="pillar">
+          <span class="num">02</span>
+          <h3>收纳先于装饰</h3>
+          <p>孰妇提倡“先给每件事物一个位置”。台面留白、抽屉分层、杂物归位，比添置更多装饰更能改变一个家的气质。孰妇的收纳系列，就是围绕这条朴素逻辑设计的。</p>
+        </article>
+        <article class="pillar">
+          <span class="num">03</span>
+          <h3>家常值得被记录</h3>
+          <p>孰妇设有家庭叙事专栏，记录普通人家的一餐一饭。我们相信，被记下来的家常才不容易被遗忘，而一个家庭的味道，正是这样一代代传下去的。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLLECTION -->
+  <section class="section" id="collection" aria-labelledby="collectionTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Selected Objects</span>
+        <h2 id="collectionTitle">孰妇甄选：六件日常器物</h2>
+        <p class="lead">以下器物来自孰妇与手作工坊的长期合作系列。可按类别筛选，也可输入关键词快速查找；喜欢某一件，点亮爱心即可标记。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="甄选器物筛选">
+        <button class="chip" data-cat="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="餐器" aria-pressed="false">餐器</button>
+        <button class="chip" data-cat="炊具" aria-pressed="false">炊具</button>
+        <button class="chip" data-cat="收纳" aria-pressed="false">收纳</button>
+        <button class="chip" data-cat="布艺" aria-pressed="false">布艺</button>
+        <div class="search-box">
+          <label for="itemSearch" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索孰妇甄选器物</label>
+          <input type="search" id="itemSearch" placeholder="搜索器物，如：陶碗、收纳" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="餐器" data-name="孰妇手作粗陶饭碗">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=640&q=70" alt="孰妇手作粗陶饭碗，米灰釉面带有细微手纹质感" width="640" height="480" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">餐器 · 手作陶</span>
+            <h3>孰妇手作粗陶饭碗</h3>
+            <p>柴烧粗陶胎体，米灰釉略带砂感，碗沿外翻贴合唇形，盛饭不烫手。容量约 320 毫升，适合日常三餐。</p>
+            <div class="card-foot">
+              <span class="price">¥ 88</span>
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ <span class="like-num">126</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="炊具" data-name="孰妇铸铁焖炖锅">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1584990347449-a2d4c2c9c4b3?auto=format&fit=crop&w=640&q=70" alt="孰妇铸铁焖炖锅，深绿色锅身配木质手柄置于灶台上" width="640" height="480" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">炊具 · 铸铁</span>
+            <h3>孰妇铸铁焖炖锅</h3>
+            <p>厚壁蓄热均匀，小火即可焖出软烂汤菜。锅盖内侧设有凝水点，汤汁回流不干锅，适合周末慢炖。</p>
+            <div class="card-foot">
+              <span class="price">¥ 468</span>
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ <span class="like-num">204</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="收纳" data-name="孰妇竹制分层收纳屉">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=640&q=70" alt="孰妇竹制分层收纳屉，抽屉内整齐分层摆放餐具" width="640" height="480" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">收纳 · 竹木</span>
+            <h3>孰妇竹制分层收纳屉</h3>
+            <p>可伸缩隔板适配多数抽屉，把筷子、汤勺、刀具分区安放。竹面经食品级涂装处理，擦拭即净。</p>
+            <div class="card-foot">
+              <span class="price">¥ 139</span>
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ <span class="like-num">98</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="布艺" data-name="孰妇亚麻餐垫三件套">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=640&q=70" alt="孰妇亚麻餐垫三件套，浅灰绿亚麻布面铺在木餐桌上" width="640" height="480" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">布艺 · 亚麻</span>
+            <h3>孰妇亚麻餐垫三件套</h3>
+            <p>水洗亚麻手感柔软，吸水性好，铺在木桌上不易滑动。三色一组，轮换使用，餐桌气色随季节变化。</p>
+            <div class="card-foot">
+              <span class="price">¥ 119</span>
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ <span class="like-num">76</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="餐器" data-name="孰妇高脚玻璃水杯">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=640&q=70" alt="孰妇高脚玻璃水杯，透明杯身盛着清水与一片柠檬" width="640" height="480" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">餐器 · 玻璃</span>
+            <h3>孰妇高脚玻璃水杯</h3>
+            <p>杯壁厚薄过渡自然，握持轻盈，杯口打磨圆润。无论晨起一杯温水，还是待客的果饮，都拿得出手。</p>
+            <div class="card-foot">
+              <span class="price">¥ 59</span>
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ <span class="like-num">153</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="炊具" data-name="孰妇榉木料理砧板">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=640&q=70" alt="孰妇榉木料理砧板，木质砧板上放着切好的蔬菜" width="640" height="480" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">炊具 · 木作</span>
+            <h3>孰妇榉木料理砧板</h3>
+            <p>整块榉木铣削成型，边角圆弧过渡，悬挂孔方便沥水。厚度与重量兼顾，切菜时不打滑、不移位。</p>
+            <div class="card-foot">
+              <span class="price">¥ 158</span>
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ <span class="like-num">187</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的孰妇器物，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="section story" id="story" aria-labelledby="storyTitle">
+    <div class="wrap story-grid">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=70" alt="孰妇品牌故事场景，暖光下的一家人围坐共享晚餐" width="800" height="600" loading="lazy">
+      </figure>
+      <div>
+        <span class="eyebrow">Our Story</span>
+        <h2 id="storyTitle">孰妇，从一句家常的追问开始</h2>
+        <blockquote>“孰”问的是谁在操持，“妇”记的是那份长久的承担。孰妇想做的，是让这份操持被看见、被支持。</blockquote>
+        <p>2018 年，几位长期在厨房与家务里打转的设计师聚在一起。她们发现，市面上的许多家居产品善于营造“拍出来好看”的瞬间，却很少真正照顾到日日重复的动作：洗、切、煮、擦、收。孰妇因此决定，从这些最不显眼的环节入手做产品。</p>
+        <p>孰妇的第一件产品，是一只去掉多余装饰的粗陶饭碗。它不追求釉色的均匀，反而保留了手作留下的细小纹路。也正是从这只碗开始，孰妇逐渐形成了自己的判断标准：器物要被反复使用，才配谈美。</p>
+        <div class="facts">
+          <div><strong>设计原则</strong><span>先实用，再谈形式；少一点，多一点顺手。</span></div>
+          <div><strong>供应链</strong><span>与手作工坊长期合作，小批量、可追溯。</span></div>
+          <div><strong>家庭叙事</strong><span>记录真实餐桌，累计收录一百余组家常故事。</span></div>
+          <div><strong>线下空间</strong><span>孰妇体验厨房，定期举办器物养护与手作课。</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section class="section" id="journal" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Family Journal</span>
+        <h2 id="journalTitle">孰妇家庭叙事</h2>
+        <p class="lead">孰妇的编辑团队会定期走进普通人的厨房，记录他们与器物相处的方式。这些叙事不是产品说明，而是关于如何把日子过顺的现场笔记。</p>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item">
+          <span class="year">2026 · 冬</span>
+          <h3>一碗热汤的时间感</h3>
+          <p>在城南的一户三代同住的家里，晚饭的汤总是从下午三点开始准备。孰妇记录下那口铸铁锅如何在灶上慢慢焖着，以及一家人如何围绕“今天喝什么汤”展开一天里最轻松的对话。</p>
+        </article>
+        <article class="timeline-item">
+          <span class="year">2026 · 秋</span>
+          <h3>把抽屉重新分一次格</h3>
+          <p>一位年轻母亲用孰妇竹制收纳屉把厨房抽屉重新分层后，发现自己每天找勺子的时间少了两分钟。她在记录里写道：秩序不是约束，而是把时间还给自己。</p>
+        </article>
+        <article class="timeline-item">
+          <span class="year">2026 · 夏</span>
+          <h3>餐桌上的亚麻与蝉鸣</h3>
+          <p>夏夜的餐桌铺上孰妇亚麻餐垫，孩子在旁边写作业，父亲切西瓜，母亲把凉菜一一摆好。孰妇的摄影编辑说，这张照片里没有一件贵重的东西，却让人想立刻回家吃饭。</p>
+        </article>
+        <article class="timeline-item">
+          <span class="year">2026 · 春</span>
+          <h3>砧板的年轮</h3>
+          <p>一块用了五年的榉木砧板，边缘已被磨出圆润的弧度。孰妇邀请木作师傅讲述如何养护木器，也请主人说说这块砧板见证过的年夜饭与深夜加班后的一碗面。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于孰妇的常见问答</h2>
+        <p class="lead">这些问题来自孰妇的用户与线下体验空间的访客，点击即可展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3><button class="faq-q" aria-expanded="false">孰妇的器物为什么多为小批量生产？</button></h3>
+          <div class="faq-a"><p>孰妇与手作工坊采用小批量合作方式，一是为了让陶土、木料在自然节奏里完成干燥与烧制，二是为了保留手工留下的细微差异。每批数量有限，但批次之间会持续补货。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" aria-expanded="false">粗陶饭碗可以放进洗碗机吗？</button></h3>
+          <div class="faq-a"><p>可以，但建议使用温和档位。粗陶胎体吸水率略高于瓷质，长期高温冲洗后需充分晾干再收纳，以免底部积存水汽。手洗时用软布擦拭即可，避免钢丝球摩擦釉面。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" aria-expanded="false">铸铁焖炖锅第一次使用要注意什么？</button></h3>
+          <div class="faq-a"><p>先用温水与少量中性洗涤剂清洗，擦干后薄薄涂一层食用油，小火加热两分钟即可完成开锅。日常使用后避免骤冷骤热，能让锅体更耐用。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" aria-expanded="false">孰妇家庭叙事专栏接受投稿吗？</button></h3>
+          <div class="faq-a"><p>接受。孰妇欢迎读者分享自家餐桌上的故事与器物使用心得。可通过页脚的“投稿入口”提交简介与照片，编辑会在十个工作日内回复是否采用。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" aria-expanded="false">如何参加孰妇线下体验厨房的活动？</button></h3>
+          <div class="faq-a"><p>孰妇体验厨房每月安排两至三场器物养护与手作课程，名额通过官方渠道提前公布。可先通过联系我们留下联系方式，活动开放报名时会优先通知。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="eyebrow" style="color:#f0c9b0;border-color:#f0c9b0">Stay in Touch</span>
+          <h2 id="contactTitle">和孰妇一起，把日常过得更顺手</h2>
+          <p>留下你的联系方式，孰妇会不定期寄出器物养护笔记、家庭叙事新篇与线下活动邀请。我们不发促销轰炸，只在真正有内容时出现。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn" id="openSubscribe">订阅孰妇通讯</button>
+          <button class="btn btn-ghost" id="openSubmit">投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>孰妇</h4>
+        <p>孰妇是专注东方家庭生活方式的品牌，以甄选器物、家庭叙事与原产地合作为核心。日常有序，烟火有度。</p>
+        <p style="margin-top:14px"><button class="copy-btn" id="copyLink">复制本站链接</button></p>
+      </div>
+      <div>
+        <h4>了解孰妇</h4>
+        <ul>
+          <li><a href="#pillars">品牌主张</a></li>
+          <li><a href="#story">孰妇故事</a></li>
+          <li><a href="#journal">家庭叙事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>孰妇甄选</h4>
+        <ul>
+          <li><a href="#collection">餐器系列</a></li>
+          <li><a href="#collection">炊具系列</a></li>
+          <li><a href="#collection">收纳与布艺</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务与支持</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">联系我们</a></li>
+          <li><a href="#contact">线下体验厨房</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2018–2026 孰妇品牌 · 保留所有权利</span>
+      <span>孰妇 · 日常有序，烟火有度</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<div class="modal" id="subscribeModal" role="dialog" aria-modal="true" aria-labelledby="subTitle">
+  <div class="modal-card">
+    <button class="modal-close" aria-label="关闭弹窗">✕</button>
+    <h3 id="subTitle">订阅孰妇通讯</h3>
+    <p>填写邮箱，即可收到孰妇的器物养护笔记与家庭叙事新篇。</p>
+    <form id="subForm">
+      <label for="subEmail" style="font-size:.86rem;color:var(--ink-soft)">邮箱</label>
+      <input type="email" id="subEmail" placeholder="you@example.com" required>
+      <button class="btn" type="submit">确认订阅</button>
+    </form>
+  </div>
+</div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-card">
+    <button class="modal-close" aria-label="关闭弹窗">✕</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>分享你的家常故事与器物心得，孰妇编辑会认真阅读每一份投稿。</p>
+    <form id="submitForm">
+      <label for="subName" style="font-size:.86rem;color:var(--ink-soft)">称呼</label>
+      <input type="text" id="subName" placeholder="如何称呼你" required>
+      <label for="subStory" style="font-size:.86rem;color:var(--ink-soft)">故事简介</label>
+      <textarea id="subStory" rows="4" placeholder="简单讲讲你的餐桌或器物故事" required></textarea>
+      <button class="btn" type="submit">提交给孰妇</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('itemSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = card.getAttribute('data-name').toLowerCase();
+      var okCat = (activeCat === '全部') || (cat === activeCat);
+      var okQ = !q || name.indexOf(q) !== -1;
+      var show = okCat && okQ;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('data-liked') === 'true';
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(liked){
+        numEl.textContent = Math.max(0, n - 1);
+        btn.setAttribute('data-liked','false');
+        btn.setAttribute('aria-pressed','false');
+        btn.firstChild.nodeValue = '♡ ';
+      }else{
+        numEl.textContent = n + 1;
+        btn.setAttribute('data-liked','true');
+        btn.setAttribute('aria-pressed','true');
+        btn.firstChild.nodeValue = '♥ ';
+        showToast('已加入孰妇心愿单');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+  window.addEventListener('resize', function(){
+    document.querySelectorAll('.faq-item.open .faq-a').forEach(function(a){
+      a.style.maxHeight = a.scrollHeight + 'px';
+    });
+  });
+
+  /* 弹窗 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    m.classList.add('show');
+    var input = m.querySelector('input, textarea');
+    if(input) setTimeout(function(){ input.focus(); }, 120);
+  }
+  function closeModal(m){ m.classList.remove('show'); }
+  document.getElementById('openSubscribe').addEventListener('click', function(){ openModal('subscribeModal'); });
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal('submitModal'); });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeModal(m); });
+    var btn = m.querySelector('.modal-close');
+    if(btn) btn.addEventListener('click', function(){ closeModal(m); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal.show').forEach(closeModal);
+    }
+  });
+
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal(document.getElementById('subscribeModal'));
+    showToast('订阅成功，感谢关注孰妇');
+    this.reset();
+  });
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal(document.getElementById('submitModal'));
+    showToast('投稿已提交，孰妇编辑将尽快联系你');
+    this.reset();
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，可分享给家人'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var t = document.createElement('textarea');
+      t.value = url; document.body.appendChild(t); t.select();
+      try{ document.execCommand('copy'); done(); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(t);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>

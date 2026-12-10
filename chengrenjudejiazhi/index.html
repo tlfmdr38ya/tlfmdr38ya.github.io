@@ -1,0 +1,905 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成人剧_成人剧推荐与深度解析_剧集口碑与人物点评</title>
+<meta name="description" content="成人剧观察站，聚焦成人剧推荐、剧情深度解析与口碑点评，整理高分剧集、人物弧光与观剧指南，帮助观众理性选择值得一看的成人题材剧集。">
+<link rel="canonical" href="https://example.com/adult-drama">
+<meta name="theme-color" content="#1d2a4a">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "成人剧观察站",
+  "url": "https://example.com/adult-drama",
+  "description": "成人剧推荐、深度解析与口碑点评的剧集观察平台。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "成人剧观察站",
+    "foundingDate": "2019-05-18"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#16213b;
+  --ink-soft:#3b4a68;
+  --primary:#1d2a4a;
+  --accent:#c8863c;
+  --accent-soft:#e9d6bb;
+  --teal:#2f6f6a;
+  --bg:#f4f2ee;
+  --card:#ffffff;
+  --line:#dcd6cc;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(22,33,59,.10);
+  --shadow-sm:0 4px 14px rgba(22,33,59,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--teal);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem);letter-spacing:.02em;}
+h2{font-size:clamp(1.3rem,2.8vw,1.85rem);}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+p{margin:0 0 1em;}
+.container{width:min(1140px,92vw);margin:0 auto;}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;padding:.6em 1em;z-index:99;}
+.skip-link:focus{left:8px;top:8px;}
+
+/* 顶部品牌栏 */
+.topbar{
+  background:linear-gradient(135deg,#1d2a4a 0%,#283a63 55%,#22324f 100%);
+  color:#eef1f7;
+  border-bottom:3px solid var(--accent);
+}
+.topbar-inner{
+  display:flex;flex-wrap:wrap;align-items:center;gap:1rem;
+  padding:.9rem 0;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;color:#fff;letter-spacing:.12em;
+  display:flex;align-items:center;gap:.55rem;
+}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--accent),#a8661f);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+}
+.topbar-spacer{flex:1 1 auto;}
+.top-meta{font-size:.82rem;color:#c6cee0;letter-spacing:.04em;}
+
+/* 导航 */
+.nav-wrap{background:#fff;box-shadow:var(--shadow-sm);position:sticky;top:0;z-index:50;}
+.nav-bar{display:flex;align-items:center;gap:.5rem;padding:.35rem 0;}
+.nav-toggle{
+  display:none;
+  margin-left:auto;
+  background:var(--primary);color:#fff;border:0;
+  padding:.55rem .9rem;border-radius:9px;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:#2b3d69;}
+.nav-list{
+  list-style:none;display:flex;flex-wrap:wrap;gap:.2rem;
+  margin:0;padding:0;flex:1 1 auto;
+}
+.nav-list a{
+  display:block;padding:.75rem .85rem;color:var(--ink-soft);
+  font-size:.95rem;border-radius:8px;font-weight:500;
+}
+.nav-list a:hover{background:#eef1f7;color:var(--primary);text-decoration:none;}
+.nav-search{margin-left:auto;display:flex;gap:.4rem;}
+.nav-search input{
+  border:1px solid var(--line);border-radius:9px;padding:.5rem .7rem;
+  font-size:.9rem;width:170px;background:#fbfaf7;color:var(--ink);
+}
+.nav-search input:focus{border-color:var(--teal);}
+.btn{
+  border:0;cursor:pointer;border-radius:9px;font-size:.9rem;
+  padding:.5rem .95rem;font-weight:600;transition:transform .15s ease,background .2s ease;
+  background:var(--teal);color:#fff;
+}
+.btn:hover{background:#24565127;background:#255a56;text-decoration:none;transform:translateY(-1px);}
+.btn-accent{background:var(--accent);color:#fff;}
+.btn-accent:hover{background:#ad722c;}
+.btn-ghost{background:#fff;color:var(--primary);border:1px solid var(--line);}
+.btn-ghost:hover{background:#eef1f7;}
+
+/* 主视觉 */
+.hero{
+  background:
+    radial-gradient(900px 340px at 82% -10%,rgba(200,134,60,.28),transparent 65%),
+    radial-gradient(700px 300px at 5% 110%,rgba(47,111,106,.28),transparent 60%),
+    #f7f5f0;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+  padding:2.6rem 0 2.9rem;
+}
+.hero-kicker{
+  display:inline-block;background:#fff;border:1px solid var(--accent-soft);
+  color:#8a5a1d;font-size:.8rem;font-weight:700;letter-spacing:.14em;
+  padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1 .hl{color:var(--accent);}
+.hero p.lead{font-size:1.03rem;color:var(--ink-soft);max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;}
+.hero-stats .stat b{display:block;font-size:1.5rem;color:var(--primary);}
+.hero-stats .stat span{font-size:.82rem;color:var(--ink-soft);}
+.hero-figure{
+  background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);
+  overflow:hidden;border:1px solid var(--line);
+}
+.hero-figure figcaption{
+  padding:.85rem 1rem;font-size:.85rem;color:var(--ink-soft);
+  border-top:1px solid var(--line);background:#fbfaf7;
+}
+.hero-figure img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+
+/* 通用 section */
+.section{padding:3rem 0;}
+.section-head{max-width:62ch;margin-bottom:1.8rem;}
+.section-head .eyebrow{
+  font-size:.8rem;font-weight:800;letter-spacing:.18em;color:var(--teal);
+  text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+.section-head p{color:var(--ink-soft);margin-bottom:0;}
+
+/* 筛选标签 */
+.filter-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--teal);color:var(--teal);}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff;}
+
+/* 卡片网格 */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  box-shadow:var(--shadow-sm);transition:transform .18s ease,box-shadow .18s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1 1 auto;}
+.card .tag{
+  font-size:.75rem;font-weight:700;color:#8a5a1d;background:#f6ecd9;
+  display:inline-block;padding:.15rem .6rem;border-radius:6px;margin-bottom:.55rem;
+  align-self:flex-start;letter-spacing:.05em;
+}
+.card h3{margin-bottom:.4rem;}
+.card p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.9rem;}
+.card .meta{
+  margin-top:auto;display:flex;align-items:center;gap:.9rem;
+  font-size:.82rem;color:#6a768d;flex-wrap:wrap;
+}
+.icon-btn{
+  border:0;background:none;cursor:pointer;font-size:.82rem;color:#6a768d;
+  display:inline-flex;align-items:center;gap:.3rem;padding:.2rem .25rem;border-radius:6px;
+}
+.icon-btn:hover{color:var(--accent);}
+.icon-btn.liked{color:#b8512f;font-weight:700;}
+.icon-btn.faved{color:var(--teal);font-weight:700;}
+
+/* 深度解析双栏 */
+.two-col{display:grid;grid-template-columns:1.4fr 1fr;gap:2rem;align-items:start;}
+.article-list{list-style:none;margin:0;padding:0;}
+.article-list li{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.25rem;margin-bottom:1rem;box-shadow:var(--shadow-sm);
+}
+.article-list h3{
+  font-size:1.08rem;margin-bottom:.3rem;
+}
+.article-list h3 a{color:var(--primary);}
+.article-list p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.55rem;}
+.article-list .meta{font-size:.8rem;color:#6a768d;}
+.side-note{
+  background:linear-gradient(160deg,#fdfbf6,#f2efe7);
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.4rem 1.2rem;box-shadow:var(--shadow-sm);
+}
+.side-note h3{color:var(--primary);}
+.side-note ul{margin:.4rem 0 0;padding-left:1.15rem;color:var(--ink-soft);font-size:.93rem;}
+.side-note li{margin-bottom:.55rem;}
+.pull-quote{
+  border-left:4px solid var(--accent);
+  background:#fff;border-radius:0 10px 10px 0;
+  padding:1rem 1.2rem;margin:1.4rem 0 0;color:var(--ink-soft);
+  font-size:.95rem;
+}
+
+/* 人物 / 数据版块 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.split figure{margin:0;background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-sm);}
+.split figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.split figure figcaption{padding:.8rem 1rem;font-size:.83rem;color:var(--ink-soft);border-top:1px solid var(--line);}
+.bullet-list{list-style:none;margin:0;padding:0;}
+.bullet-list li{
+  position:relative;padding-left:1.6rem;margin-bottom:.85rem;font-size:.96rem;color:var(--ink-soft);
+}
+.bullet-list li::before{
+  content:"";position:absolute;left:0;top:.62em;width:.6rem;height:.6rem;border-radius:50%;
+  background:var(--accent);
+}
+
+/* 数据表 */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.93rem;}
+caption{text-align:left;padding:.9rem 1.1rem;font-weight:700;color:var(--primary);font-size:.95rem;border-bottom:1px solid var(--line);background:#fbfaf7;}
+th,td{padding:.8rem 1.1rem;text-align:left;border-bottom:1px solid #eee9e0;}
+th{background:#f6f3ec;color:var(--ink-soft);font-weight:700;font-size:.85rem;letter-spacing:.04em;}
+tbody tr:last-child td{border-bottom:0;}
+tbody tr:hover{background:#faf8f3;}
+.score{color:var(--accent);font-weight:800;}
+
+/* FAQ */
+.faq{max-width:840px;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.8rem;overflow:hidden;box-shadow:var(--shadow-sm);
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--primary);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:#f8f5ee;}
+.faq-q .sign{color:var(--accent);font-size:1.2rem;flex:0 0 auto;transition:transform .2s ease;}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg);}
+.faq-a{padding:0 1.15rem 1.05rem;color:var(--ink-soft);font-size:.94rem;display:none;}
+.faq-a.open{display:block;}
+
+/* 订阅 / 行动区 */
+.cta-band{
+  background:linear-gradient(135deg,#1d2a4a,#2a3d66 60%,#1e3050);
+  color:#eef1f7;border-radius:18px;padding:2.2rem;box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:#c9d2e5;margin-bottom:1.1rem;}
+.cta-form{display:flex;gap:.5rem;flex-wrap:wrap;}
+.cta-form input{
+  flex:1 1 190px;min-width:0;border:1px solid #4a5a80;background:#25355a;color:#fff;
+  padding:.62rem .9rem;border-radius:9px;font-size:.92rem;
+}
+.cta-form input::placeholder{color:#9dabc8;}
+.cta-form input:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.form-msg{font-size:.85rem;color:#f0c98f;margin-top:.6rem;min-height:1.2em;}
+
+/* 评论区 */
+.comments{max-width:840px;}
+.comment-card{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:1rem 1.15rem;margin-bottom:.9rem;box-shadow:var(--shadow-sm);
+}
+.comment-head{display:flex;align-items:center;gap:.6rem;margin-bottom:.4rem;flex-wrap:wrap;}
+.avatar{
+  width:34px;height:34px;border-radius:50%;background:var(--accent-soft);
+  color:#8a5a1d;display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:0 0 auto;
+}
+.comment-name{font-weight:700;font-size:.9rem;color:var(--primary);}
+.comment-date{font-size:.78rem;color:#8a93a8;}
+.comment-body{font-size:.93rem;color:var(--ink-soft);margin:0;}
+
+/* 页脚 */
+footer{
+  background:#1a2438;color:#c4cce0;padding:2.8rem 0 1.6rem;margin-top:3rem;
+  border-top:4px solid var(--accent);
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem;}
+footer p,footer li{font-size:.88rem;color:#a9b3ca;}
+footer ul{list-style:none;margin:0;padding:0;}
+footer li{margin-bottom:.45rem;}
+footer a{color:#c4cce0;}
+footer a:hover{color:#f0c98f;}
+.foot-bottom{
+  border-top:1px solid #2c3852;margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.82rem;color:#8b96af;
+}
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:60;
+  background:var(--primary);color:#fff;border:0;border-radius:50%;
+  width:46px;height:46px;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  display:none;place-items:center;
+}
+.to-top.show{display:grid;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--primary);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .two-col,.split,.cta-band{grid-template-columns:1fr;}
+  .nav-search input{width:140px;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-bar{flex-wrap:wrap;padding:.4rem 0 .6rem;}
+  .nav-list{
+    display:none;width:100%;flex-direction:column;gap:0;
+    border-top:1px solid var(--line);margin-top:.4rem;padding-top:.4rem;
+  }
+  .nav-list.open{display:flex;}
+  .nav-list a{padding:.8rem .5rem;border-bottom:1px solid #f0ece4;}
+  .nav-search{width:100%;margin:.5rem 0 0;}
+  .nav-search input{flex:1 1 auto;width:auto;}
+  .grid{grid-template-columns:1fr;}
+  .hero{padding-bottom:0;}
+  .hero h1{font-size:1.7rem;}
+  .section{padding:2.2rem 0;}
+  .cta-band{padding:1.5rem;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+  .top-meta{font-size:.76rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳至主要内容</a>
+
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a class="logo" href="#top"><span class="logo-mark">剧</span>成人剧</a>
+    <div class="topbar-spacer"></div>
+    <span class="top-meta">成人剧观察站 · 理性观剧指南 · 2026年12月3日</span>
+  </div>
+</header>
+
+<div class="nav-wrap" id="top">
+  <div class="container nav-bar">
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">☰ 导航</button>
+    <ul class="nav-list" id="navList">
+      <li><a href="#recommend">精选推荐</a></li>
+      <li><a href="#analysis">深度解析</a></li>
+      <li><a href="#people">人物弧光</a></li>
+      <li><a href="#ranking">口碑榜</a></li>
+      <li><a href="#faq">观剧问答</a></li>
+      <li><a href="#talk">观众评论</a></li>
+    </ul>
+    <form class="nav-search" id="searchForm" role="search">
+      <label for="searchInput" style="position:absolute;left:-9999px;">搜索成人剧</label>
+      <input id="searchInput" type="search" placeholder="搜索剧名或题材…" autocomplete="off">
+      <button class="btn" type="submit">搜索</button>
+    </form>
+  </div>
+</div>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-kicker">成人剧 · 深度观看</span>
+        <h1 id="hero-title">成人剧的价值，<span class="hl">在于把复杂的人生讲清楚</span></h1>
+        <p class="lead">成人剧并非单纯的年龄标签，而是指面向成熟观众、以复杂人性与真实社会处境为核心的剧集类型。我们持续整理成人剧推荐、剧情解析与人物点评，帮你在有限的时间里，挑到真正值得投入的那一部。</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#recommend">查看精选推荐</a>
+          <a class="btn btn-ghost" href="#analysis">阅读深度解析</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>186</b><span>已收录成人剧条目</span></div>
+          <div class="stat"><b>42</b><span>深度解析长文</span></div>
+          <div class="stat"><b>7.9</b><span>站内均分（10分制）</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="电影院放映厅内景，与成人剧放映和观剧氛围相关" width="1200" height="750" loading="eager">
+        <figcaption>成人剧的观看场景，往往从一间安静的放映厅或客厅开始。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="recommend" aria-labelledby="recommend-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">精选推荐</span>
+        <h2 id="recommend-title">值得优先打开的成人剧清单</h2>
+        <p>以下条目按题材归类，覆盖家庭伦理、职场博弈、犯罪悬疑与时代群像。筛选标签可即时过滤，帮助你按当下心情选择成人剧。</p>
+      </div>
+
+      <div class="filter-row" role="group" aria-label="按题材筛选成人剧">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="家庭" aria-pressed="false">家庭伦理</button>
+        <button class="chip" data-filter="职场" aria-pressed="false">职场博弈</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">犯罪悬疑</button>
+        <button class="chip" data-filter="年代" aria-pressed="false">时代群像</button>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="家庭">
+          <img src="https://images.unsplash.com/photo-1516302752625-fcc3c50ae61f?auto=format&fit=crop&w=800&q=70" alt="家庭餐桌旁的安静对话，对应成人剧中的家庭伦理题材" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <span class="tag">家庭伦理</span>
+            <h3>《长夜饭桌》</h3>
+            <p>一顿饭贯穿三代人的沉默与和解。成人剧里少见的克制表达，用日常细节堆出情绪的临界点。</p>
+            <div class="meta">
+              <button class="icon-btn like-btn" data-count="312" aria-pressed="false">♡ <span>312</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <span>2025 · 12集</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="职场">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=70" alt="现代写字楼办公空间，对应成人剧中的职场博弈题材" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <span class="tag">职场博弈</span>
+            <h3>《会议室第三排》</h3>
+            <p>把权力写成一种空气。成人剧的职场线在这里不靠金句，而靠会议的座次与沉默的时长。</p>
+            <div class="meta">
+              <button class="icon-btn like-btn" data-count="268" aria-pressed="false">♡ <span>268</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <span>2025 · 10集</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑">
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70" alt="夜色中的城市街灯，对应成人剧中的犯罪悬疑题材" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <span class="tag">犯罪悬疑</span>
+            <h3>《雾港七号》</h3>
+            <p>一桩旧案牵出整座港口的关系网。成人剧的悬疑不追求反转密度，而是追问每个人为何沉默。</p>
+            <div class="meta">
+              <button class="icon-btn like-btn" data-count="401" aria-pressed="false">♡ <span>401</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <span>2026 · 14集</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="年代">
+          <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=800&q=70" alt="旧式街区的砖墙与窗，对应成人剧中的时代群像题材" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <span class="tag">时代群像</span>
+            <h3>《铁轨以南》</h3>
+            <p>一个厂区、两代人的选择。成人剧处理时代的方式，是把宏大叙事缩进一间职工宿舍的灯里。</p>
+            <div class="meta">
+              <button class="icon-btn like-btn" data-count="197" aria-pressed="false">♡ <span>197</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <span>2024 · 16集</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="家庭">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="窗边交谈的两个人，对应成人剧中的亲密关系与家庭题材" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <span class="tag">家庭伦理</span>
+            <h3>《我们各自的家》</h3>
+            <p>离婚之后的三口之家。成人剧把体面与疲惫同时摊开，让每一次和解都显得昂贵。</p>
+            <div class="meta">
+              <button class="icon-btn like-btn" data-count="355" aria-pressed="false">♡ <span>355</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <span>2026 · 12集</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="职场">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="桌面上摊开的文件与笔记，对应成人剧中的职场与律师题材" width="800" height="450" loading="lazy">
+          <div class="card-body">
+            <span class="tag">职场博弈</span>
+            <h3>《同行审慎》</h3>
+            <p>律所里的一次道德取舍。成人剧的专业性来自细节，而不是对白里的术语堆叠。</p>
+            <div class="meta">
+              <button class="icon-btn like-btn" data-count="224" aria-pressed="false">♡ <span>224</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <span>2025 · 11集</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="filterEmpty" style="display:none;color:#8a5a1d;font-weight:600;">没有找到匹配的题材，请尝试其他筛选条件。</p>
+    </div>
+  </section>
+
+  <section class="section" id="analysis" aria-labelledby="analysis-title" style="background:#eceae4;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">深度解析</span>
+        <h2 id="analysis-title">成人剧为什么需要被认真讨论</h2>
+        <p>成人剧的观看门槛不在画面，而在理解成本。它要求观众接住留白、接受人物不占理、允许结局没有答案。</p>
+      </div>
+      <div class="two-col">
+        <ul class="article-list">
+          <li>
+            <h3><a href="#analysis">留白即叙事：成人剧的沉默美学</a></h3>
+            <p>在成人剧里，一段静默常常比十分钟争吵更有信息量。镜头停在没说完的话上，观众被迫参与推理：这个人物是在让步，还是在等一个更难看的收场。</p>
+            <div class="meta">解析 · 8 分钟阅读 · 更新于 2026年11月</div>
+          </li>
+          <li>
+            <h3><a href="#analysis">不讨喜的主角，才是成人剧的诚意</a></h3>
+            <p>成人剧常被误解为“压抑”，其实它只是拒绝讨好。主角做了错的选择、承担了后果、仍继续生活，这种不圆满恰恰是成熟叙事的底线。</p>
+            <div class="meta">解析 · 6 分钟阅读 · 更新于 2026年10月</div>
+          </li>
+          <li>
+            <h3><a href="#analysis">从家庭到职场：成人剧的空间叙事</a></h3>
+            <p>餐桌、会议室、楼道口，这些空间的权力关系构成了成人剧的隐形骨架。人物站的位置，往往比台词更早透露结局。</p>
+            <div class="meta">解析 · 7 分钟阅读 · 更新于 2026年9月</div>
+          </li>
+        </ul>
+        <aside class="side-note" aria-labelledby="view-title">
+          <h3 id="view-title">观看成人剧的三点建议</h3>
+          <ul>
+            <li><strong>先看题材边界：</strong>成人剧涉及时段、暴力与伦理议题，进入前先确认内容尺度是否适合自己与同看者。</li>
+            <li><strong>慢一点：</strong>成人剧的信息常藏在停顿里，倍速会吞掉大部分表演细节与情绪转折。</li>
+            <li><strong>留一点余量：</strong>不必一次看完，成人剧的情绪密度高，分次观看反而更容易体会人物变化。</li>
+          </ul>
+          <p class="pull-quote">“成人剧不是让你更悲观，而是让你更少被简单答案说服。”</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="people" aria-labelledby="people-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">人物弧光</span>
+        <h2 id="people-title">成人剧里那些被写得很具体的人</h2>
+        <p>成年人的变化通常没有响亮的节点。成人剧擅长把转折写成细小的偏移：一次改口、一个停顿、一次没有拨出的电话。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1000&q=70" alt="剧场内的人物剪影，对应成人剧中对人物弧光的刻画" width="1000" height="750" loading="lazy">
+          <figcaption>成人剧的人物塑造，往往从剪影与姿态开始，而不是从自我介绍开始。</figcaption>
+        </figure>
+        <div>
+          <ul class="bullet-list">
+            <li><strong>被责任压弯的中年人：</strong>成人剧最常写的不是失败，而是持续承担。人物的体面来自每天照常出门。</li>
+            <li><strong>擅长讲道理的年轻人：</strong>他们需要在自己的逻辑失效时，第一次真正听见别人的处境。</li>
+            <li><strong>沉默的长辈：</strong>成人剧让他们不必被完全理解，只给出足够拼出真相的碎片。</li>
+            <li><strong>职场中的中间层：</strong>既不是决策者，也不是受害者，成人剧把他们的犹疑写成了叙事动力。</li>
+          </ul>
+          <p style="color:var(--ink-soft);font-size:.94rem;">这些人物都不完美，却因此具有可讨论性。观众对成人剧的争论，往往不是“好坏”，而是“如果是我会怎么做”。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="ranking" aria-labelledby="ranking-title" style="background:#f0eee8;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">口碑榜</span>
+        <h2 id="ranking-title">站内成人剧口碑指数</h2>
+        <p>分数由文本完成度、表演可信度与主题深度三项合成，满分 10 分。保留一位小数，仅作观看参考。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>2026 年 12 月成人剧站内口碑榜（节选）</caption>
+          <thead>
+            <tr><th scope="col">剧名</th><th scope="col">题材</th><th scope="col">年份</th><th scope="col">口碑指数</th><th scope="col">一句话点评</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>雾港七号</td><td>犯罪悬疑</td><td>2026</td><td class="score">8.9</td><td>把谜底让给人物，而不是让给反转。</td></tr>
+            <tr><td>长夜饭桌</td><td>家庭伦理</td><td>2025</td><td class="score">8.6</td><td>一顿饭吃出三代人的账本。</td></tr>
+            <tr><td>我们各自的家</td><td>家庭伦理</td><td>2026</td><td class="score">8.4</td><td>体面之下的疲惫被拍得很轻。</td></tr>
+            <tr><td>会议室第三排</td><td>职场博弈</td><td>2025</td><td class="score">8.2</td><td>座次即权力，沉默即态度。</td></tr>
+            <tr><td>铁轨以南</td><td>时代群像</td><td>2024</td><td class="score">8.1</td><td>把年代感落在灯泡和饭票上。</td></tr>
+            <tr><td>同行审慎</td><td>职场博弈</td><td>2025</td><td class="score">7.8</td><td>专业细节扎实，情感线略保守。</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1rem;font-size:.86rem;color:#6a768d;">榜单每季度更新，评分会随新播出成人剧集与观众反馈调整。</p>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">观剧问答</span>
+        <h2 id="faq-title">关于成人剧的常见疑问</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成人剧和普通电视剧的差别在哪？<span class="sign">＋</span></button>
+          <div class="faq-a">成人剧更强调复杂处境与道德灰度，人物通常不承担“正确示范”的功能。它把理解权交还给观众，因此节奏偏慢、留白偏多，也更需要耐心。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何挑选适合自己的成人剧？<span class="sign">＋</span></button>
+          <div class="faq-a">先定题材，再看长度。情绪低落时避开高密度冲突的犯罪悬疑，选家庭伦理中的克制作品更容易进入。若时间有限，优先选 10 至 12 集的短季成人剧。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成人剧适合和家人一起看吗？<span class="sign">＋</span></button>
+          <div class="faq-a">取决于具体作品。部分成人剧包含暴力、成瘾或亲密关系议题，建议提前确认内容尺度。与家人共看时，可在每集后留几分钟讨论，往往比剧情本身更有价值。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么成人剧常被说“看不懂”？<span class="sign">＋</span></button>
+          <div class="faq-a">多因信息以省略方式呈现：关键动因藏在一次沉默或一个空镜里。把倍速关掉、回看两三个场景，通常就能补上叙事缺口。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="cta-title" style="padding-top:0;">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">订阅成人剧观察周刊</h2>
+          <p>每周一封，包含新剧提醒、深度解析与口碑变动，不追热点，只做筛选。</p>
+          <form class="cta-form" id="ctaForm">
+            <label for="emailInput" style="position:absolute;left:-9999px;">邮箱地址</label>
+            <input id="emailInput" type="email" placeholder="留下你的邮箱" required>
+            <button class="btn btn-accent" type="submit">订阅</button>
+          </form>
+          <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+        </div>
+        <div>
+          <p style="margin-bottom:.5rem;color:#c9d2e5;">本周更新</p>
+          <ul class="bullet-list" style="color:#dbe2f0;">
+            <li>《雾港七号》结局解析已上线</li>
+            <li>成人剧家庭伦理专题新增 3 部</li>
+            <li>口碑榜季度调整正在进行</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="talk" aria-labelledby="talk-title" style="background:#eceae4;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">观众评论</span>
+        <h2 id="talk-title">他们在成人剧里看到了什么</h2>
+        <p>以下为观众留言节选，观点各异，仅代表个人观看体验。</p>
+      </div>
+      <div class="comments">
+        <article class="comment-card">
+          <div class="comment-head"><span class="avatar">周</span><span class="comment-name">周叙</span><span class="comment-date">2026-11-28</span></div>
+          <p class="comment-body">《长夜饭桌》最打动我的是没有人被写成反派。成人剧如果都能这样处理家庭矛盾，讨论会少很多火药味。</p>
+        </article>
+        <article class="comment-card">
+          <div class="comment-head"><span class="avatar">林</span><span class="comment-name">林见山</span><span class="comment-date">2026-11-21</span></div>
+          <p class="comment-body">看了三年成人剧，最深的体会是别倍速。那些停顿里有全部的信息，快进之后只剩情节骨架。</p>
+        </article>
+        <article class="comment-card">
+          <div class="comment-head"><span class="avatar">陈</span><span class="comment-name">陈哑</span><span class="comment-date">2026-11-09</span></div>
+          <p class="comment-body">《会议室第三排》把职场的疲惫写得非常准，尤其是下班后在楼下站一会儿再回家的那一段。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>成人剧观察站</h3>
+        <p>专注成人剧的推荐、解析与口碑记录。我们相信成熟的剧集值得被认真看完、认真讨论。</p>
+        <p style="font-size:.82rem;color:#8b96af;">本站内容为观看参考，评分与点评仅代表编辑与观众个人观点。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#recommend">精选推荐</a></li>
+          <li><a href="#analysis">深度解析</a></li>
+          <li><a href="#ranking">口碑榜</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#recommend">家庭伦理成人剧</a></li>
+          <li><a href="#recommend">职场博弈成人剧</a></li>
+          <li><a href="#recommend">犯罪悬疑成人剧</a></li>
+          <li><a href="#recommend">时代群像成人剧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于与联系</h3>
+        <ul>
+          <li><a href="#faq">观剧问答</a></li>
+          <li><a href="#talk">观众评论</a></li>
+          <li><a href="#cta-title">订阅周刊</a></li>
+        </ul>
+        <button class="btn btn-ghost" id="copyLink" type="button" style="margin-top:.5rem;">复制本页链接</button>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 成人剧观察站 · 保留所有权利</span>
+      <span>本页最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 题材筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var emptyTip = document.getElementById('filterEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match){ visible++; }
+      });
+      emptyTip.style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  /* 搜索真实过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var q = searchInput.value.trim();
+    if(!q){
+      cards.forEach(function(c){ c.style.display = ''; });
+      emptyTip.style.display = 'none';
+      showToast('请输入剧名或题材关键词');
+      return;
+    }
+    var found = 0;
+    cards.forEach(function(card){
+      var text = card.textContent + ' ' + card.getAttribute('data-cat');
+      var match = text.indexOf(q) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match){ found++; }
+    });
+    emptyTip.style.display = found ? 'none' : 'block';
+    showToast(found ? ('找到 ' + found + ' 部相关成人剧') : '未找到匹配的成人剧');
+    if(found){
+      document.getElementById('recommend').scrollIntoView({behavior:'smooth'});
+    }
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var span = btn.querySelector('span');
+      if(liked){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        btn.firstChild.nodeValue = '♡ ';
+        span.textContent = base;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        btn.firstChild.nodeValue = '♥ ';
+        span.textContent = base + 1;
+        showToast('已记录你的喜欢');
+      }
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', faved ? 'false' : 'true');
+      btn.classList.toggle('faved', !faved);
+      btn.textContent = faved ? '☆ 收藏' : '★ 已收藏';
+      showToast(faved ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var ans = q.nextElementSibling;
+      ans.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 订阅表单反馈 */
+  var ctaForm = document.getElementById('ctaForm');
+  var formMsg = document.getElementById('formMsg');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('emailInput').value.trim();
+    if(!email || email.indexOf('@') === -1){
+      formMsg.textContent = '请填写有效的邮箱地址。';
+      return;
+    }
+    formMsg.textContent = '订阅成功，我们会把下一期成人剧周刊发到这个邮箱。';
+    ctaForm.reset();
+    showToast('订阅成功，感谢关注成人剧观察站');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var tmp = document.createElement('textarea');
+      tmp.value = url;
+      document.body.appendChild(tmp);
+      tmp.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>

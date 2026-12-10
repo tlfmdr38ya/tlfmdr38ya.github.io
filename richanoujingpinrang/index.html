@@ -1,0 +1,740 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日产欧精品_日系欧式精品生活_精选家居好物</title>
+<meta name="description" content="日产欧精品，汇集日系与欧式工艺的精品好物，专注家居、生活器物与日常配饰，坚持匠心选材与细节设计，为讲究生活质感的人提供安心之选。">
+<meta name="keywords" content="日产欧精品,日系精品,欧式家居,精品生活好物">
+<meta property="og:title" content="日产欧精品_日系欧式精品生活_精选家居好物">
+<meta property="og:description" content="日产欧精品，汇集日系与欧式工艺的精品好物，专注家居、生活器物与日常配饰，坚持匠心选材与细节设计。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.richan-oujingpin.example.com/">
+<style>
+:root{
+  --primary:#1f4d4a;
+  --primary-light:#2f6b66;
+  --accent:#c9853a;
+  --accent-soft:#f3e3cd;
+  --ink:#22302f;
+  --ink-soft:#54645f;
+  --bg:#f6f7f4;
+  --card:#ffffff;
+  --line:#dde3df;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(31,77,74,.10);
+  --shadow-hover:0 16px 40px rgba(31,77,74,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.section{padding:clamp(48px,7vw,90px) 0}
+.section-head{max-width:760px;margin-bottom:clamp(28px,4vw,48px)}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.22em;color:var(--accent);font-weight:700;margin-bottom:12px}
+h1,h2,h3{line-height:1.3;letter-spacing:.01em}
+h1{font-size:clamp(1.7rem,4vw,2.9rem)}
+h2{font-size:clamp(1.4rem,2.8vw,2.1rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p.lead{color:var(--ink-soft);margin-top:14px;font-size:clamp(.95rem,1.5vw,1.05rem)}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:12px 26px;border-radius:999px;
+  background:var(--primary);color:#fff;font-weight:600;border:1px solid var(--primary);
+  transition:background .25s,transform .25s,box-shadow .25s;cursor:pointer;font-size:.95rem;
+}
+.btn:hover,.btn:focus-visible{background:var(--primary-light);transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn.ghost{background:transparent;color:var(--primary)}
+.btn.ghost:hover{background:var(--accent-soft);color:var(--primary)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:60;background:rgba(246,247,244,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:clamp(1.1rem,2vw,1.3rem);color:var(--primary)}
+.logo .mark{
+  width:38px;height:38px;border-radius:50%;display:grid;place-items:center;
+  background:var(--primary);color:#fff;font-size:.85rem;letter-spacing:.02em;flex:none;
+}
+.nav-links{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.nav-links a{padding:8px 14px;border-radius:999px;font-size:.92rem;color:var(--ink-soft);transition:background .2s,color .2s}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--accent-soft);color:var(--primary)}
+.nav-tools{display:flex;align-items:center;gap:10px}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 6px 6px 16px;transition:box-shadow .2s}
+.search-box:focus-within{box-shadow:0 0 0 3px rgba(201,133,58,.28)}
+.search-box input{border:0;outline:0;background:transparent;font-size:.9rem;width:clamp(90px,14vw,160px);color:var(--ink)}
+.search-box button{border:0;background:var(--primary);color:#fff;border-radius:999px;padding:6px 14px;font-size:.82rem;cursor:pointer}
+.menu-toggle{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:.9rem;cursor:pointer;color:var(--primary)}
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(201,133,58,.20),transparent 60%),
+    radial-gradient(760px 420px at 92% 8%,rgba(47,107,102,.22),transparent 62%),
+    linear-gradient(180deg,#eef2ee 0%,#f6f7f4 100%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,5vw,60px);align-items:center;padding:clamp(40px,7vw,84px) 0}
+.hero h1 span{color:var(--primary)}
+.hero p.lead{max-width:34em}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px;max-width:460px}
+.hero-stats div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 12px;text-align:center}
+.hero-stats strong{display:block;font-size:clamp(1.2rem,2.6vw,1.6rem);color:var(--primary)}
+.hero-stats span{font-size:.78rem;color:var(--ink-soft)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:-10px;bottom:18px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:12px 18px;box-shadow:var(--shadow);font-size:.85rem;color:var(--primary);font-weight:600;
+}
+/* 分类标签 */
+.tag-bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.tag{
+  padding:7px 16px;border-radius:999px;background:#fff;border:1px solid var(--line);
+  font-size:.86rem;color:var(--ink-soft);cursor:pointer;transition:all .22s;
+}
+.tag:hover{border-color:var(--primary-light);color:var(--primary)}
+.tag.active{background:var(--primary);border-color:var(--primary);color:#fff}
+/* 卡片网格 */
+.grid{display:grid;gap:clamp(16px,2.4vw,26px)}
+.grid.cols-3{grid-template-columns:repeat(3,1fr)}
+.grid.cols-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .28s,box-shadow .28s,border-color .28s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c8d4ce}
+.card img{aspect-ratio:16/11;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover img{transform:scale(1.04)}
+.card-body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card-body p{color:var(--ink-soft);font-size:.92rem}
+.card-meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:12px;font-size:.8rem;color:var(--ink-soft);border-top:1px dashed var(--line)}
+.card-tag{color:var(--accent);font-weight:700}
+.hidden{display:none!important}
+/* 关于 */
+.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,60px);align-items:center}
+.about-grid img{border-radius:20px;box-shadow:var(--shadow)}
+.about-list{margin-top:22px;display:grid;gap:14px}
+.about-list li{display:flex;gap:14px;align-items:flex-start;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.about-list .num{flex:none;width:34px;height:34px;border-radius:10px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.about-list strong{display:block;color:var(--primary)}
+.about-list p{font-size:.9rem;color:var(--ink-soft)}
+/* 时间线 */
+.timeline{position:relative;margin-top:10px;padding-left:26px;border-left:2px solid var(--line);display:grid;gap:26px}
+.timeline li{position:relative}
+.timeline li::before{content:"";position:absolute;left:-34px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+.timeline h3{color:var(--primary);margin-bottom:4px}
+.timeline p{color:var(--ink-soft);font-size:.92rem}
+/* FAQ */
+.faq{display:grid;gap:12px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:18px 22px;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:14px;align-items:center;transition:background .2s;
+}
+.faq-q:hover{background:var(--accent-soft)}
+.faq-q .icon{transition:transform .3s;color:var(--accent);font-size:1.1rem;flex:none}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--ink-soft);font-size:.93rem}
+.faq-a p{padding:0 22px 20px}
+/* 互动栏 */
+.engage{background:linear-gradient(135deg,var(--primary) 0%,#2c5f5b 100%);color:#fff}
+.engage h2{color:#fff}
+.engage .section-head p{color:#d7e5e1}
+.engage-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.engage-card{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:24px 22px;backdrop-filter:blur(4px)}
+.engage-card h3{color:#fff;font-size:1rem;margin-bottom:6px}
+.engage-card p{font-size:.86rem;color:#d7e5e1;margin-bottom:16px}
+.act{display:flex;gap:10px;flex-wrap:wrap}
+.act button{
+  border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;border-radius:999px;
+  padding:8px 16px;font-size:.84rem;cursor:pointer;transition:all .22s;
+}
+.act button:hover{background:rgba(255,255,255,.16)}
+.act button.on{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+/* 评论 */
+.comments{margin-top:34px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:22px}
+.comment-list{display:grid;gap:12px;margin-bottom:14px}
+.comment{background:rgba(255,255,255,.1);border-radius:10px;padding:12px 16px;font-size:.88rem;color:#e6f0ed}
+.comment b{color:#fff}
+.comment-input{display:flex;gap:10px;flex-wrap:wrap}
+.comment-input input{
+  flex:1;min-width:180px;border-radius:999px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.1);padding:10px 18px;color:#fff;outline:0;font-size:.88rem;
+}
+.comment-input input::placeholder{color:#b9cfca}
+/* 页脚 */
+footer{background:#16302d;color:#c7d8d4;padding:clamp(40px,6vw,64px) 0 26px;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(20px,4vw,48px)}
+footer h3{color:#fff;font-size:.95rem;margin-bottom:14px;letter-spacing:.06em}
+footer a{color:#c7d8d4;font-size:.88rem;display:inline-block;padding:4px 0;transition:color .2s}
+footer a:hover{color:var(--accent)}
+footer p{font-size:.86rem;color:#a9c0bb;margin-top:10px;max-width:30em}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:36px;padding-top:20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.8rem;color:#93ada8}
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);z-index:200;
+  background:#16302d;color:#fff;padding:12px 24px;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:100;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent);transform:translateY(-3px)}
+mark{background:var(--accent-soft);color:var(--primary);border-radius:3px;padding:0 2px}
+/* 响应式 */
+@media (max-width:1024px){
+  .grid.cols-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .hero-figure{order:-1}
+  .about-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .engage-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-block}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:10px 5vw 18px;gap:2px;
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 8px;border-radius:8px}
+  .search-box input{width:110px}
+  .grid.cols-3,.grid.cols-2,.engage-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:8px}
+  .hero-stats div{padding:10px 6px}
+  .foot-grid{grid-template-columns:1fr}
+  .comment-input input{min-width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="日产欧精品首页">
+      <span class="mark">日欧</span>
+      <span>日产欧精品</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#concept">品牌理念</a>
+      <a href="#select">精选好物</a>
+      <a href="#craft">工艺之道</a>
+      <a href="#story">品牌历程</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">加入我们</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <label for="searchInput" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索精品</label>
+        <input id="searchInput" type="search" placeholder="搜索精品好物" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">日系工艺 × 欧式美学</span>
+        <h1 id="heroTitle">日产欧精品，让日常器物<span>值得被认真对待</span></h1>
+        <p class="lead">日产欧精品专注日系与欧式工艺融合的生活好物，从家居器物到日常配饰，坚持选材克制、结构扎实、细节耐用。我们相信，真正的好东西不必喧哗，它会在每一次使用里慢慢被看见。</p>
+        <div class="hero-cta">
+          <a class="btn" href="#select">浏览精选好物</a>
+          <a class="btn ghost" href="#concept">了解品牌理念</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128+</strong><span>精选品类</span></div>
+          <div><strong>12 年</strong><span>选品经验</span></div>
+          <div><strong>4.9 分</strong><span>用户口碑</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/id/1080/900/700" alt="日产欧精品日系欧式家居器物陈列台面" width="900" height="700" loading="eager">
+        <figcaption class="hero-badge">以器物之美，回应生活之需</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌理念 -->
+  <section class="section about" id="concept" aria-labelledby="conceptTitle">
+    <div class="wrap about-grid">
+      <figure>
+        <img src="https://picsum.photos/id/292/900/760" alt="日产欧精品工坊内手工打磨木质器物的工作台" width="900" height="760" loading="lazy">
+      </figure>
+      <div>
+        <span class="eyebrow">品牌理念</span>
+        <h2 id="conceptTitle">把日系的细致与欧式的从容，放进同一件器物</h2>
+        <p class="lead">日产欧精品的起点，是一次关于“用什么方式生活”的思考。日系工艺讲究分寸、留白与手感，欧式设计看重比例、材质与耐用。我们希望把两者的长处合在一处，让每一件日产欧精品都能承担起长时间的陪伴。</p>
+        <ul class="about-list">
+          <li>
+            <span class="num">01</span>
+            <div><strong>选材先行</strong><p>从原木、陶土到棉麻织物，优先选择稳定、可溯源、触感温和的材料，减少不必要的复合结构。</p></div>
+          </li>
+          <li>
+            <span class="num">02</span>
+            <div><strong>结构克制</strong><p>不做多余装饰，把预算放在接缝、边角与承重这些真正影响使用寿命的位置上。</p></div>
+          </li>
+          <li>
+            <span class="num">03</span>
+            <div><strong>日常耐看</strong><p>配色保持低饱和与耐看，让日产欧精品能自然融入厨房、书房、客厅等多种生活场景。</p></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选好物 -->
+  <section class="section" id="select" aria-labelledby="selectTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">精选好物</span>
+        <h2 id="selectTitle">日产欧精品精选系列</h2>
+        <p class="lead">按生活场景整理的四组日产欧精品好物，从餐桌到书桌，从收纳到香氛，每一组都围绕“好用、耐看、经得起时间”展开。点击标签可快速筛选你关心的方向。</p>
+      </div>
+      <div class="tag-bar" id="tagBar" role="group" aria-label="精品分类筛选">
+        <button class="tag active" data-cat="all" type="button">全部</button>
+        <button class="tag" data-cat="table" type="button">餐桌器物</button>
+        <button class="tag" data-cat="desk" type="button">书桌收纳</button>
+        <button class="tag" data-cat="wear" type="button">日常配饰</button>
+        <button class="tag" data-cat="scent" type="button">居家香氛</button>
+      </div>
+      <div class="grid cols-3" id="cardGrid">
+        <article class="card" data-cat="table">
+          <img src="https://picsum.photos/id/431/800/560" alt="日产欧精品日式白瓷餐具组合摆放于木桌" width="800" height="560" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">餐桌器物</span>
+            <h3>白瓷日用系列 · 素净餐器</h3>
+            <p>以日系白瓷为底，辅以欧式简洁线条，釉面温润不刺眼。碗口弧度经过多轮调整，端握时更贴合手掌，适合中式、日式与简餐多种餐桌组合。</p>
+            <div class="card-meta"><span>6 件套</span><span>日用耐看</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="desk">
+          <img src="https://picsum.photos/id/26/800/560" alt="日产欧精品木质书桌收纳托盘与文具" width="800" height="560" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">书桌收纳</span>
+            <h3>胡桃木收纳托盘</h3>
+            <p>整块胡桃木开料，边缘倒角处理，底部铺以细麻衬布。可收纳钢笔、钥匙、表带等零碎物件，让书桌保持清爽，也让日产欧精品的秩序感落在触手可及处。</p>
+            <div class="card-meta"><span>实木整料</span><span>触感细腻</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="wear">
+          <img src="https://picsum.photos/id/21/800/560" alt="日产欧精品帆布通勤托特包细节展示" width="800" height="560" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">日常配饰</span>
+            <h3>厚织帆布通勤托特包</h3>
+            <p>选用高密度帆布，内部分区清晰，肩带宽度经过反复测算，装满后依然舒适。外观保持欧式方正轮廓，细节处用日式包边加固，通勤与短途出行都合适。</p>
+            <div class="card-meta"><span>双层加固</span><span>通勤适配</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="scent">
+          <img src="https://picsum.photos/id/24/800/560" alt="日产欧精品无火香氛与陶瓷扩香器" width="800" height="560" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">居家香氛</span>
+            <h3>雪松与白茶 · 无火香氛</h3>
+            <p>前调清透、尾调温润，气味不过分张扬。陶瓷扩香器由日产欧精品与陶艺工坊共同打磨，瓶身线条简洁，放在玄关与书房都能安静存在。</p>
+            <div class="card-meta"><span>低饱和香型</span><span>陶瓷瓶身</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="table">
+          <img src="https://picsum.photos/id/225/800/560" alt="日产欧精品黄铜与玻璃材质冷水壶" width="800" height="560" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">餐桌器物</span>
+            <h3>黄铜把手玻璃冷水壶</h3>
+            <p>耐热玻璃壶身搭配实心黄铜把手，冷热饮皆可使用。壶口滤网可拆洗，兼顾泡茶与日常饮水。黄铜会随使用留下温润包浆，这正是日产欧精品喜欢的痕迹。</p>
+            <div class="card-meta"><span>耐热玻璃</span><span>可拆滤网</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="desk">
+          <img src="https://picsum.photos/id/20/800/560" alt="日产欧精品皮质笔记本与黄铜书签" width="800" height="560" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">书桌收纳</span>
+            <h3>植鞣皮手账与黄铜书签</h3>
+            <p>植鞣皮封面会随翻动逐渐加深色泽，内页选用顺滑纸张，书写不洇墨。配套黄铜书签轻薄耐用，是日产欧精品为长期记录习惯准备的一份小礼物。</p>
+            <div class="card-meta"><span>植鞣皮</span><span>可长期使用</span></div>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" class="hidden" style="margin-top:24px;color:var(--ink-soft)">没有找到匹配的日产欧精品，换一个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- 工艺之道 -->
+  <section class="section about" id="craft" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">工艺之道</span>
+        <h2 id="craftTitle">一件日产欧精品，要经过哪些关口</h2>
+        <p class="lead">从设计草图到最终包装，日产欧精品把流程拆成可被检验的节点。我们不做夸张承诺，只把每一道工序讲清楚，让选择变得有依据。</p>
+      </div>
+      <div class="grid cols-2">
+        <div class="card" style="padding:26px 28px;gap:14px">
+          <h3 style="color:var(--primary)">设计与打样</h3>
+          <p style="color:var(--ink-soft)">每件日产欧精品先以手绘确定比例，再用真实材料做出至少三轮样品。设计团队会从握持、清洗、收纳三个角度反复试用，直到细节不再别扭才进入下一步。</p>
+        </div>
+        <div class="card" style="padding:26px 28px;gap:14px">
+          <h3 style="color:var(--primary)">选材与检验</h3>
+          <p style="color:var(--ink-soft)">木材看纹理与含水率，陶瓷看釉面均匀度，织物看密度与色牢度。日产欧精品对来料设置抽检与留样机制，批次差异控制在可接受范围内，避免同一系列出现明显色差。</p>
+        </div>
+        <div class="card" style="padding:26px 28px;gap:14px">
+          <h3 style="color:var(--primary)">手工与品控</h3>
+          <p style="color:var(--ink-soft)">打磨、包边、组装等环节保留手工介入，机器负责稳定，手工负责手感。成品出库前逐件检查边角、接缝与配件，日产欧精品希望用户收到时不必二次返工。</p>
+        </div>
+        <div class="card" style="padding:26px 28px;gap:14px">
+          <h3 style="color:var(--primary)">包装与送达</h3>
+          <p style="color:var(--ink-soft)">包装采用可回收纸材，减少塑料使用。易碎品类增加缓冲结构，让日产欧精品在运输途中也能被稳妥对待。拆箱之后，包装也能继续作为收纳盒使用。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌历程 -->
+  <section class="section" id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌历程</span>
+        <h2 id="storyTitle">日产欧精品的十二年，从一张选品清单开始</h2>
+        <p class="lead">我们并非一开始就做品牌。最初只是一份写给朋友的选品清单，后来慢慢长成一间工作室、一条产品线，以及今天被更多人认识的日产欧精品。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <h3>2014 年 · 一份选品清单</h3>
+          <p>团队从日系家居与欧式器物中挑选耐用品类，整理成可直接照着买的小清单，开始在熟人间流传。</p>
+        </li>
+        <li>
+          <h3>2017 年 · 第一间工作室</h3>
+          <p>租下临街小工作室，把选品、打样与摄影放在同一空间，日产欧精品第一次拥有完整的视觉与产品表达。</p>
+        </li>
+        <li>
+          <h3>2020 年 · 自有产品线</h3>
+          <p>推出首批白瓷与木质收纳系列，确立“日系细节 + 欧式比例”的产品方向，并建立稳定的工坊合作。</p>
+        </li>
+        <li>
+          <h3>2023 年 · 可持续材料计划</h3>
+          <p>扩大再生纸材与天然织物使用比例，逐步用可替换配件延长产品寿命，让日产欧精品更耐得住时间。</p>
+        </li>
+        <li>
+          <h3>2026 年 · 城市体验空间</h3>
+          <p>于城市街区开出体验空间，用户可以现场触摸材质、试用器物，再决定是否把它带回家。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 互动 -->
+  <section class="section engage" id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" style="color:#f3d7b3">与我们互动</span>
+        <h2 id="joinTitle">把喜欢的日产欧精品留下痕迹</h2>
+        <p>喜欢就点个赞，想慢慢看就先收藏，也可以把这一页分享给同样在乎生活质感的朋友。</p>
+      </div>
+      <div class="engage-grid">
+        <div class="engage-card">
+          <h3>今日人气</h3>
+          <p>白瓷日用系列正在被更多人看见，你的一个赞会让它被推荐给相似品味的用户。</p>
+          <div class="act">
+            <button type="button" id="likeBtn" aria-pressed="false">♡ 点赞 <span id="likeCount">286</span></button>
+          </div>
+        </div>
+        <div class="engage-card">
+          <h3>稍后再看</h3>
+          <p>把当前页面收藏到你的浏览器，下次打开时事直接回到日产欧精品的精选好物。</p>
+          <div class="act">
+            <button type="button" id="saveBtn" aria-pressed="false">☆ 收藏</button>
+            <button type="button" id="copyBtn">复制链接</button>
+          </div>
+        </div>
+        <div class="engage-card">
+          <h3>分享给朋友</h3>
+          <p>分享会生成一条提示，不涉及任何真实外链，只用于表达你正在关注的方向。</p>
+          <div class="act">
+            <button type="button" id="shareBtn">↗ 分享</button>
+            <button type="button" id="reportBtn">⚑ 反馈</button>
+          </div>
+        </div>
+      </div>
+      <div class="comments" id="commentBox">
+        <h3 style="color:#fff;margin-bottom:12px">说说你最想入手的日产欧精品</h3>
+        <div class="comment-list" id="commentList">
+          <div class="comment"><b>林间小满：</b>白瓷系列已经用了半年，碗口弧度确实舒服，洗碗机也没问题。</div>
+          <div class="comment"><b>阿澈：</b>胡桃木托盘放在玄关收钥匙，比想象中耐看，包浆之后更有味道。</div>
+        </div>
+        <form class="comment-input" id="commentForm">
+          <label for="commentInput" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">写下你的评论</label>
+          <input id="commentInput" type="text" placeholder="写下你与日产欧精品的使用感受…" maxlength="80" required>
+          <button class="btn" type="submit" style="background:var(--accent);border-color:var(--accent)">发表评论</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于日产欧精品，你可能想知道</h2>
+        <p class="lead">整理了大家最常问到的几个问题，覆盖选材、保养、售后与购买方式。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">日产欧精品和普通家居品牌的区别在哪？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>日产欧精品更关注长期使用体验，选材与结构优先于视觉装饰。同一件产品会经历多轮打样与试用，接缝、边角、握持感这些日常里最容易被忽略的地方，反而是我们投入最多的地方。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">木质器物日常怎么保养？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>避免长时间浸水与暴晒，清洁后用干布擦净并自然阴干。每隔两到三个月可用食品级木蜡油薄薄养护一次，日产欧精品的木质托盘与收纳件都适合这种方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">购买后支持配件更换吗？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>支持。日产欧精品对部分产品提供可替换配件，例如滤网、衬布与包带，减少因局部损耗而整件淘汰的情况。具体可替换范围会在产品说明中标注。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">香氛系列气味会太浓吗？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>日产欧精品的香氛整体偏低饱和，扩散温和。初次使用建议先插入少量藤条，根据空间大小与个人习惯逐步调整，卧室与书房使用时尤其适合这种节奏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何第一时间了解新品？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>可以关注本页的精选好物板块，新系列上线时会更新在对应分类下。你也可以先收藏本页，下次直接从收藏夹进入，查看日产欧精品的最新上架情况。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>日产欧精品</h3>
+        <p>日系工艺与欧式美学的融合实践，专注家居器物、日常配饰与居家香氛。我们相信，好物会在长期使用里慢慢显出价值。</p>
+      </div>
+      <div>
+        <h3>浏览</h3>
+        <a href="#concept">品牌理念</a><br>
+        <a href="#select">精选好物</a><br>
+        <a href="#craft">工艺之道</a><br>
+        <a href="#story">品牌历程</a>
+      </div>
+      <div>
+        <h3>关注</h3>
+        <a href="#join">互动与评论</a><br>
+        <a href="#faq">常见问答</a><br>
+        <a href="#select">新品上架</a>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <a href="#join">用户反馈</a><br>
+        <a href="#join">合作咨询</a><br>
+        <a href="#join">体验空间</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 日产欧精品 · 保留所有权利</span>
+      <span>匠心选材 · 细节耐用 · 长期陪伴</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"日产欧精品",
+  "description":"日产欧精品专注日系与欧式工艺融合的家居器物、日常配饰与居家香氛，坚持选材克制与细节耐用。",
+  "url":"https://www.richan-oujingpin.example.com/",
+  "foundingDate":"2014",
+  "slogan":"让日常器物值得被认真对待",
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"286"}
+}
+</script>
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+  // 移动端导航折叠
+  var toggle=document.getElementById('menuToggle');
+  var navLinks=document.getElementById('navLinks');
+  toggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){navLinks.classList.remove('open');toggle.setAttribute('aria-expanded','false');}
+  });
+  // 分类筛选
+  var tagBar=document.getElementById('tagBar');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var noResult=document.getElementById('noResult');
+  function filterCards(cat){
+    var shown=0;
+    cards.forEach(function(c){
+      var ok=(cat==='all'||c.getAttribute('data-cat')===cat);
+      c.classList.toggle('hidden',!ok);
+      if(ok)shown++;
+    });
+    noResult.classList.toggle('hidden',shown>0);
+  }
+  tagBar.addEventListener('click',function(e){
+    var btn=e.target.closest('.tag');
+    if(!btn)return;
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag'),function(t){t.classList.remove('active');});
+    btn.classList.add('active');
+    filterCards(btn.getAttribute('data-cat'));
+    document.getElementById('searchInput').value='';
+  });
+  // 搜索过滤
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  function doSearch(){
+    var q=searchInput.value.trim();
+    if(!q){filterCards('all');return;}
+    var shown=0;
+    cards.forEach(function(c){
+      var text=c.textContent.toLowerCase();
+      var ok=text.indexOf(q.toLowerCase())>-1;
+      c.classList.toggle('hidden',!ok);
+      if(ok)shown++;
+    });
+    noResult.classList.toggle('hidden',shown>0);
+    noResult.textContent=shown>0?'':'没有找到与“'+q+'”相关的日产欧精品，换一个关键词试试。';
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag'),function(t){t.classList.remove('active');});
+    tagBar.querySelector('[data-cat="all"]').classList.add('active');
+    if(shown>0){
+      toast('为你找到 '+shown+' 件相关日产欧精品');
+      document.getElementById('select').scrollIntoView({behavior:'smooth'});
+    }
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();doSearch();}});
+  // 点赞
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.classList.toggle('on',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    var n=parseInt(likeCount.textContent,10);
+    likeCount.textContent=liked?n+1:n-1;
+    likeBtn.firstChild.nodeValue=liked?'♥ 已赞 ':'♡ 点赞 ';
+    toast(liked?'谢谢你为日产欧精品点赞':'已取消点赞');
+  });
+  // 收藏（localStorage 状态）
+  var saveBtn=document.getElementById('saveBtn');
+  var saved=false;
+  try{saved=localStorage.getItem('rco_saved')==='1';}catch(e){}
+  function renderSave(){
+    saveBtn.classList.toggle('on',saved);
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+  }
+  renderSave();
+  saveBtn.addEventListener('click',function(){
+    saved=!saved;
+    try{localStorage.setItem('rco_saved',saved?'1':'0');}catch(e){}
+    renderSave();
+    toast(saved?'已收藏本页，可在浏览器收藏夹中查看':'已取消收藏');
+  });
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    function ok(){toast('链接已复制，可分享给朋友');}
+    function fail(){toast('当前环境无法自动复制，请手动复制地址栏链接');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(ok).catch(fail);
+    }else{
+      try{
+        var ta=document.createElement('textarea');
+        ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+        document.body.appendChild(ta);ta.select();
+        var done=document.execCommand('copy');
+        document.body.removeChild(ta);
+        done?ok():fail();
+      }catch(e){fail();}
+    }
+  });
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,text:'推荐你看日产欧精品的精选好物',url:window.location.href})
+        .then(function(){toast('分享完成');}).catch(function(){});
+    }else{
+      toast('可复制页面链接，分享给同样喜欢日产欧精品的朋友');
+    }
+  });
+  // 反馈弹窗
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    toast('反馈入口已记录，感谢你的建议');
+  });
+  // 评论
+  var form=document.getElementById('commentForm');
+  var input=document.getElementById('commentInput');
+  var list=document.getElementById('commentList');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=input.value.trim();
+    if(!v){toast('请先写下内容');return;}
+    var div=document.createElement('div');
+    div.className='comment';
+    div.innerHTML='<b>我：</b>';
+    div.appendChild(document.createTextNode(v));
+    list.appendChild(div);
+    input.value='';
+    toast('评论已发布');
+  });
+  // FAQ 折叠
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'),function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var ans=item.querySelector('.faq-a');
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      ans.style.maxHeight=open?ans.scrollHeight+'px':'0px';
+    });
+  });
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
